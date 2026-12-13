@@ -187,3 +187,7 @@ See [CONTRIBUTING](./CONTRIBUTING.md) for details on how to contribute to this p
 ## License
 
 This project is licensed under Apache 2.0. See the [LICENSE](./LICENSE) file for details.
+
+## Openstead Studio
+
+See the [Openstead Studio setup guide](openstead/README.md) for local Studio configuration.
