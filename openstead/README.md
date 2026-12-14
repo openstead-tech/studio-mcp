@@ -23,3 +23,7 @@ claude mcp add --scope local --transport http openstead "$OPENSTEAD_MCP_URL"   -
 Add a Streamable HTTP server named `openstead` in the private user-level MCP config. Set the Studio URL and an `Authorization` header whose value is `Bearer YOUR_STUDIO_TOKEN`. Keep it out of any tracked workspace config.
 
 Connect and call `get_project` to verify the project ref, then run `list_tables`. The local server lists public table and view names without returning row data. This endpoint has no public listener or hosted connector.
+
+## Compatibility smoke check
+
+Load [the SDK fixture](sdk-smoke-fixture.sql) into a disposable local Studio project. In the client, call `get_project` and verify the returned ref matches the selected project. Then call `list_tables` and check that it includes `openstead_connect_sdk_probe`. These are separate calls. Seeing the tool in an inventory verifies discovery only.
